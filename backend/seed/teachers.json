@@ -1,0 +1,38 @@
+[
+  {
+    "userEmail": "teacherA@example.com",
+    "code": "1000000001",
+    "isActive": true,
+    "startDate": "2010-09-01T00:00:00.000Z",
+    "teacherPositionsCodes": [
+      "MATH01"
+    ],
+    "degrees": [
+      {
+        "type": "Bachelor",
+        "school": "Hanoi University",
+        "major": "Mathematics",
+        "year": 2002,
+        "isGraduated": true
+      }
+    ]
+  },
+  {
+    "userEmail": "teacherB@example.com",
+    "code": "1000000002",
+    "isActive": true,
+    "startDate": "2012-09-01T00:00:00.000Z",
+    "teacherPositionsCodes": [
+      "PHYS01"
+    ],
+    "degrees": [
+      {
+        "type": "Master",
+        "school": "HCMC University",
+        "major": "Physics",
+        "year": 2008,
+        "isGraduated": true
+      }
+    ]
+  }
+]

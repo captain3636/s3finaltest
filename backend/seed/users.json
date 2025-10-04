@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Nguyen Van A",
+    "email": "teacherA@example.com",
+    "phoneNumber": "0901234567",
+    "address": "Hanoi",
+    "identity": "123456789",
+    "dob": "1980-01-01T00:00:00.000Z",
+    "role": "TEACHER"
+  },
+  {
+    "name": "Tran Thi B",
+    "email": "teacherB@example.com",
+    "phoneNumber": "0912345678",
+    "address": "HCMC",
+    "identity": "987654321",
+    "dob": "1985-05-05T00:00:00.000Z",
+    "role": "TEACHER"
+  }
+]

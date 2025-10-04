@@ -1,0 +1,23 @@
+/* Modern professional styles */
+:root{
+  --accent: #0b5fff;
+  --muted: #6b7280;
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --radius: 14px;
+}
+body{ margin:0; font-family: Inter, Arial, sans-serif; background:var(--bg); color:#0f172a; }
+.app-header{ background: linear-gradient(90deg,#0b0f1a 0%, #0b1330 100%); padding:18px 36px; display:flex; align-items:center; justify-content:space-between; }
+.logo{ color:white; font-weight:700; font-size:20px; letter-spacing:0.4px; }
+.hero{ background: linear-gradient(180deg, rgba(11,95,255,0.06), rgba(11,95,255,0.02)); border-radius:16px; padding:28px; margin-bottom:20px; display:flex; align-items:center; gap:24px; }
+.hero .hero-text h1{ margin:0; font-size:28px; }
+.hero .hero-text p{ margin:8px 0 0 0; color:var(--muted); }
+.container{ max-width:1200px; margin:24px auto; padding:0 20px; }
+.card-grid{ display:grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap:20px; }
+.pro-card{ background:var(--card); border-radius:var(--radius); padding:20px; box-shadow: 0 8px 22px rgba(12,14,20,0.06); min-height:160px; display:flex; flex-direction:column; gap:8px; }
+.pro-card .meta{ display:flex; gap:12px; align-items:center; }
+.pro-card .meta .info h3{ margin:0; font-size:16px; }
+.pro-card .meta .info p{ margin:0; color:var(--muted); font-size:13px; }
+.actions-row{ display:flex; gap:8px; margin-top:auto; }
+.banner-img{ width:140px; height:100px; border-radius:10px; object-fit:cover; }
+@media (max-width:600px){ .hero{ flex-direction:column; text-align:center } }

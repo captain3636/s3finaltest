@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Math Teacher",
+    "code": "MATH01",
+    "des": "Teaches Mathematics",
+    "isActive": true
+  },
+  {
+    "name": "Physics Teacher",
+    "code": "PHYS01",
+    "des": "Teaches Physics",
+    "isActive": true
+  }
+]
